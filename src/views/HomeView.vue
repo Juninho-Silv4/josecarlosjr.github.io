@@ -6,7 +6,7 @@
   import SubmenuPanel from '@/components/SubmenuPanel.vue';
 
   const nome = "José Carlos Brás da Silva Júnior";
-  const menu = ["Fundamentos", "Projetos", "Destques"];
+  const menu = ["Fundamentos", "Projetos", "Destaques"];
   const submenu1 = ["HTML/CSS", "JavaScript / TypeScript"];
   const submenu2 = ["Disciplinas", "Laboratórios"];
   const submenu3 = ["Em breve",];
